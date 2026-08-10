@@ -13,7 +13,7 @@ export const projects = [
     title: "ARIA",
     subtitle: "Adaptive Reasoning Intelligence Architecture",
     description:
-      "A personal AI operating system: an Express backend routes chat and voice through an agentic tool pipeline (calculator, weather, notes, todos, search, calendar), streams responses token-by-token over SSE, and keeps two layers of memory — regex-based fact extraction and behavioral feedback — persisted to disk. A Claw Relay module drives remote keyboard/mouse control on Windows, macOS, and Linux, plus an ESP32 BLE relay for controlling Chromebooks and sandboxed devices.",
+      "A personal AI operating system: an Express backend routes chat and voice through an agentic tool pipeline (calculator, weather, notes, todos, search, calendar), streams responses token-by-token over SSE, and keeps two layers of memory (regex-based fact extraction and behavioral feedback) persisted to disk. A Claw Relay module drives remote keyboard/mouse control on Windows, macOS, and Linux, plus an ESP32 BLE relay for controlling Chromebooks and sandboxed devices.",
     categories: ["ai", "esp32"],
     tech: ["JavaScript", "Express", "SSE", "ESP32", "BLE", "LoRA / Qwen"],
     github: "https://github.com/DaEpickid540/ARIA",
@@ -94,7 +94,7 @@ export const projects = [
     title: "Rage Room",
     subtitle: "First-person destruction sandbox",
     description:
-      "A first-person rage room built in Godot 4 — smash everything with a sledgehammer, flamethrower, or katana, including custom-loaded photos.",
+      "A first-person rage room built in Godot 4: smash everything with a sledgehammer, flamethrower, or katana, including custom-loaded photos.",
     categories: ["games"],
     tech: ["Godot 4", "GDScript"],
     github: "https://github.com/DaEpickid540/rage-room",
@@ -166,7 +166,7 @@ export const projects = [
     title: "Morse 2.0",
     subtitle: "English ⇄ Morse code converter",
     description:
-      "A simple converter that turns English into Morse code or vice versa — built for the Signs, Signals, and Codes Scouting merit badge.",
+      "A simple converter that turns English into Morse code or vice versa, built for the Signs, Signals, and Codes Scouting merit badge.",
     categories: ["basic-js"],
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/DaEpickid540/Morse2.0",

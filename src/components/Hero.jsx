@@ -10,8 +10,8 @@ export default function Hero() {
         I build <span className="accent">real projects</span> at 16.
       </h1>
       <p className="hero-sub">
-        AI agents, ESP32 hardware, Godot games, and Firebase-backed web apps —
-        shipped, not just planned.
+        AI agents, ESP32 hardware, Godot games, and Firebase-backed web apps.
+        Shipped, not just planned.
       </p>
       <div className="hero-actions">
         <Link to="/projects" className="btn btn-primary">

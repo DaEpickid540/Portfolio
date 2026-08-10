@@ -15,7 +15,7 @@ export default function About() {
       <section className="section about-bio">
         <img src={selfie} alt="Sarvin outside at a harbour" className="about-photo" />
         <p>
-          Hi, I'm Sarvin — a developer, problem-solver, and serial tinkerer
+          Hi, I'm Sarvin, a developer, problem-solver, and serial tinkerer
           who can't resist improving anything I touch, whether it's a website
           layout, a workflow, or a random piece of tech that wasn't even
           broken. I love building clean, responsive interfaces and
@@ -28,7 +28,7 @@ export default function About() {
           situations that definitely weren't in the handbook. I also play
           piano and violin and perform in my school orchestra, so I balance
           logic with creativity. I'm the kind of person who learns fast,
-          works hard, and genuinely enjoys figuring things out — whether it's
+          works hard, and genuinely enjoys figuring things out, whether it's
           debugging a stubborn script or helping younger scouts tie knots
           that don't immediately fall apart.
         </p>
