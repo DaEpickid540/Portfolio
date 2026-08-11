@@ -17,6 +17,7 @@ export const projects = [
     categories: ["ai", "esp32"],
     tech: ["JavaScript", "Express", "SSE", "ESP32", "BLE", "LoRA / Qwen"],
     github: "https://github.com/DaEpickid540/ARIA",
+    live: "https://aria-69jr.onrender.com/",
     featured: true,
   },
   {
@@ -38,6 +39,21 @@ export const projects = [
     categories: ["ai", "webapps"],
     tech: ["React", "Vite", "Firebase"],
     github: "https://github.com/DaEpickid540/GRIND",
+    live: "https://grind-app.web.app/",
+  },
+  {
+    id: "roast-bot",
+    title: "Roast Bot",
+    subtitle: "AI WhatsApp bot that texts back like Sarvin",
+    description:
+      "A WhatsApp bot that replies in Sarvin's own texting style, running a fine-tuned Qwen2.5-1.5B model locally through Ollama. Two checkpoints from the same LoRA training run are published on Hugging Face: the fully trained epoch-5 checkpoint, which sounds polished but tends to repeat training examples verbatim, and the earlier epoch-2 checkpoint, which generates original responses at the cost of a little polish.",
+    categories: ["ai"],
+    tech: ["JavaScript", "Ollama", "LoRA / Qwen2.5", "Unsloth"],
+    github: "https://github.com/DaEpickid540/roast-bot",
+    subitems: [
+      { name: "roast-bot-qwen-1b-epoch2", note: "Recommended checkpoint, avoids reciting training data", url: "https://huggingface.co/Xx-Vexento-xX/roast-bot-qwen-1b-epoch2" },
+      { name: "roast-bot-qwen-1b", note: "Fully trained checkpoint, more polished but overfit", url: "https://huggingface.co/Xx-Vexento-xX/roast-bot-qwen-1b" },
+    ],
   },
   {
     id: "hf-models",
@@ -68,6 +84,36 @@ export const projects = [
     github: "https://github.com/DaEpickid540/mom-detector",
   },
   {
+    id: "mouse-jiggler",
+    title: "Mouse Jiggler",
+    subtitle: "Chaotic BLE HID mouse",
+    description:
+      "An ESP32 board that emulates a Bluetooth mouse and sends random, aggressive movement patterns every 30 seconds or so, keeping the screen awake and confusing away-status trackers like Microsoft Teams. Pairs like a real Bluetooth mouse on Windows, macOS, and Linux, with 5 movement patterns, serial kill/resume control, and no external components required.",
+    categories: ["esp32"],
+    tech: ["ESP32", "C++", "BLE HID"],
+    github: "https://github.com/DaEpickid540/mouse-jiggler",
+  },
+  {
+    id: "esp32-led-lamp",
+    title: "ESP32 LED Lamp",
+    subtitle: "Button-controlled WS2812B lamp",
+    description:
+      "Firmware for a WS2812B LED strip controlled by a single push button, cycling through solid white, rainbow, color wipe, and breathing-pulse modes. Built to learn embedded C++.",
+    categories: ["esp32"],
+    tech: ["ESP32", "C++", "WS2812B"],
+    github: "https://github.com/DaEpickid540/ESP32-LED-Lamp",
+  },
+  {
+    id: "esp32-speaker",
+    title: "ESP32 Speaker",
+    subtitle: "DIY Bluetooth speaker with reactive LEDs",
+    description:
+      "A custom-built Bluetooth speaker: an ESP32 streams audio through a pair of MAX98357A amplifiers to four speakers, while a WS2812B LED strip reacts to the music in modes like a stereo VU meter, pulse beat, fire, and heartbeat. Built with help from Copilot and Claude, and the first project where soldering finally clicked.",
+    categories: ["esp32"],
+    tech: ["ESP32", "C++", "Bluetooth A2DP", "WS2812B"],
+    github: "https://github.com/DaEpickid540/ESP32-Speaker",
+  },
+  {
     id: "tokenmaxer",
     title: "TokenMaxer",
     subtitle: "Cookie Clicker, but everything's on fire",
@@ -87,6 +133,7 @@ export const projects = [
     categories: ["games"],
     tech: ["Godot 4", "GDScript"],
     github: "https://github.com/DaEpickid540/panic",
+    live: "https://panic-arena.web.app/",
     featured: true,
   },
   {
@@ -98,6 +145,7 @@ export const projects = [
     categories: ["games"],
     tech: ["Godot 4", "GDScript"],
     github: "https://github.com/DaEpickid540/rage-room",
+    live: "https://rage-room.web.app/",
   },
   {
     id: "imposter",
@@ -110,6 +158,17 @@ export const projects = [
     live: "https://theimposter-game.web.app/",
   },
   {
+    id: "pig-game",
+    title: "Pig Game",
+    subtitle: "Two-player dice game",
+    description:
+      "A two-player browser dice game: roll to add to your current score, or hold to bank it, but roll a 1 and you lose whatever you haven't banked yet. First to the target score wins. Built as a JavaScript practice project following Jonas Schmedtmann's Udemy course.",
+    categories: ["basic-js", "games"],
+    tech: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/DaEpickid540/PigGame",
+    live: "https://daepickid540.github.io/PigGame/",
+  },
+  {
     id: "bookware",
     title: "BookWare",
     subtitle: "School library management system",
@@ -118,6 +177,7 @@ export const projects = [
     categories: ["webapps"],
     tech: ["JavaScript", "Firebase", "Firestore", "Google Sign-In", "Google Books API"],
     github: "https://github.com/DaEpickid540/BookWare",
+    live: "https://bookware.web.app/",
     featured: true,
   },
   {
@@ -142,6 +202,17 @@ export const projects = [
     featured: true,
   },
   {
+    id: "forge",
+    title: "Forge",
+    subtitle: "Hardware inventory tracker",
+    description:
+      "A Firebase web app for cataloging electronics components, organizing them by category, subcategory, and build, with pinning and search across the whole inventory. An AI assistant (ARIA) has the current inventory as context and can answer questions like what parts are needed to wire a battery pack to an ESP32, with a choice of Claude, OpenAI, Gemini, or Groq as the provider.",
+    categories: ["webapps"],
+    tech: ["JavaScript", "Firebase", "Firestore"],
+    github: "https://github.com/DaEpickid540/hardware-tracker",
+    live: "https://forge-hw.web.app/",
+  },
+  {
     id: "school-map",
     title: "School Map",
     subtitle: "Interactive school mapping system",
@@ -159,7 +230,18 @@ export const projects = [
     categories: ["basic-js"],
     tech: ["JavaScript"],
     github: "https://github.com/DaEpickid540/MasonNavConsole",
-    live: "https://daepickid540.github.io/MasonNavConsole/",
+    live: "https://mason-navigator-app.web.app/",
+  },
+  {
+    id: "dream-center",
+    title: "Dream Center",
+    subtitle: "Static site for Mason High School's Dream Center",
+    description:
+      "A static, Firebase-hosted website for the Mason High School Dream Center, built with a Mason green color theme and a fully responsive layout. No backend, just HTML/CSS/JavaScript served through Firebase Hosting.",
+    categories: ["basic-js"],
+    tech: ["HTML", "CSS", "JavaScript", "Firebase Hosting"],
+    github: "https://github.com/DaEpickid540/dream-center",
+    live: "https://mhsdc.web.app/",
   },
   {
     id: "morse",
@@ -186,9 +268,10 @@ export const projects = [
   {
     id: "number-guessing-game",
     title: "Number Guessing Game",
-    subtitle: "Coding course project",
-    description: "A number guessing game built from a coding course that taught the basics of DOM manipulation.",
-    categories: ["basic-js"],
+    subtitle: "Udemy course project",
+    description:
+      "A number guessing game built while taking Jonas Schmedtmann's Udemy course to learn JavaScript, focused on the basics of DOM manipulation.",
+    categories: ["basic-js", "games"],
     tech: ["JavaScript", "DOM"],
     github: "https://github.com/DaEpickid540/Number-Guessing-game",
     live: "https://daepickid540.github.io/Number-Guessing-game/",
