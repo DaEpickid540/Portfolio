@@ -34,7 +34,7 @@ export default function Contact() {
         <span className="logo-dot" />
         <h2 className="contact-heading">Let's Connect</h2>
         <p className="contact-sub">
-          Reach out — I'm always up for talking through a build.
+          Reach out, I'm always up for talking through a build.
         </p>
       </div>
 
