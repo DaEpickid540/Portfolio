@@ -13,9 +13,9 @@ export const projects = [
     title: "ARIA",
     subtitle: "Adaptive Reasoning Intelligence Architecture",
     description:
-      "A personal AI operating system: an Express backend routes chat and voice through an agentic tool pipeline (calculator, weather, notes, todos, search, calendar), streams responses token-by-token over SSE, and keeps two layers of memory (regex-based fact extraction and behavioral feedback) persisted to disk. A Claw Relay module drives remote keyboard/mouse control on Windows, macOS, and Linux, plus an ESP32 BLE relay for controlling Chromebooks and sandboxed devices.",
+      "My personal AI operating system. An Express server routes chat and voice through agentic tools (calculator, weather, notes, todos, search, calendar), streams replies over SSE, and keeps long-term memory. It runs on Render or on my own PC, with a Google-only web build on Firebase Hosting. A Claw Relay drives keyboard and mouse on Windows, macOS, and Linux, an ESP32 BLE relay does the same for Chromebooks, and an MCP connector lets Claude talk to ARIA directly.",
     categories: ["ai", "esp32"],
-    tech: ["JavaScript", "Express", "SSE", "ESP32", "BLE", "LoRA / Qwen"],
+    tech: ["JavaScript", "Express", "SSE", "Firebase", "MCP", "ESP32", "BLE"],
     github: "https://github.com/DaEpickid540/ARIA",
     live: "https://aria-69jr.onrender.com/",
     featured: true,
@@ -40,6 +40,18 @@ export const projects = [
     tech: ["React", "Vite", "Firebase"],
     github: "https://github.com/DaEpickid540/GRIND",
     live: "https://grind-app.web.app/",
+  },
+  {
+    id: "openplan",
+    title: "OpenPlan",
+    subtitle: "Week planner with live Schoology grades",
+    description:
+      "A week-at-a-glance planner: drag tasks between days, set up repeating routines, and split homework into work sessions across the days you have left. The Grades page pulls every class from Schoology through a Cloudflare Worker that signs OAuth 1.0a requests, then shows needed scores and what-ifs against the A line. A remote MCP server, also on Cloudflare Workers, lets Claude read and edit the planner.",
+    categories: ["webapps", "ai"],
+    tech: ["JavaScript", "Firebase", "Cloudflare Workers", "MCP", "OAuth 1.0a"],
+    github: "https://github.com/DaEpickid540/openplan",
+    live: "https://openplan.web.app/",
+    featured: true,
   },
   {
     id: "roast-bot",
@@ -128,12 +140,25 @@ export const projects = [
   {
     id: "panic",
     title: "Panic: Arena",
-    subtitle: "Godot 4 game",
-    description: "A Godot 4 game built with GDScript, currently in active development.",
+    subtitle: "Multiplayer horror hide-and-seek",
+    description:
+      "Each round drops players into a dark, procedurally generated arena. Hunters chase with a knife and throwing weapons, the Hunted power generators to escape, and Ghosts fly through walls to grief the living with lightning strikes and fake killers. Exported from Godot 4 to HTML5 as an installable PWA, with Firebase multiplayer and touch controls on phones.",
     categories: ["games"],
-    tech: ["Godot 4", "GDScript"],
+    tech: ["Godot 4", "GDScript", "Firebase", "PWA"],
     github: "https://github.com/DaEpickid540/panic",
     live: "https://panic-arena.web.app/",
+    featured: true,
+  },
+  {
+    id: "deathbounce",
+    title: "DeathBounce",
+    subtitle: "Hack Club Haven 2026 game jam",
+    description:
+      "A top-down dungeon crawler I built with Reid Henderson and Sarvesh Raman for Hack Club Haven 2026. Fight through three rooms and two mini-boss arenas to a boss slime, then spend your coins on upgrades in the hub. Scan the QR code on the game screen and your phone becomes the controller.",
+    categories: ["games"],
+    tech: ["Godot 4", "GDScript"],
+    github: "https://github.com/DaEpickid540/haven-2026",
+    live: "https://deathbounce.web.app/",
     featured: true,
   },
   {
@@ -141,7 +166,7 @@ export const projects = [
     title: "Rage Room",
     subtitle: "First-person destruction sandbox",
     description:
-      "A first-person rage room built in Godot 4: smash everything with a sledgehammer, flamethrower, or katana, including custom-loaded photos.",
+      "A first-person rage room built in Godot 4: smash everything with a sledgehammer, flamethrower, or blade, including photos you load in yourself.",
     categories: ["games"],
     tech: ["Godot 4", "GDScript"],
     github: "https://github.com/DaEpickid540/rage-room",
@@ -184,11 +209,12 @@ export const projects = [
     id: "swimware",
     title: "Swimware",
     subtitle: "Mason Rec Rays team app",
-    description: "A secure Firebase-backed app built for a swim team to manage rosters and team operations.",
+    description:
+      "A team app for the Mason Rec Rays swim team. Admins, coaches, and swimmers each get their own access: coaches only see their own teams, and swimmers join through single-use invite links. Chat is one group chat per team with no private messages, and registration needs a parent or guardian's consent. Runs on Firebase's free plan with no Cloud Functions.",
     categories: ["webapps"],
-    tech: ["TypeScript", "Firebase"],
+    tech: ["React", "TypeScript", "Vite", "Firebase"],
     github: "https://github.com/DaEpickid540/swimware",
-    featured: true,
+    live: "https://swim-ware.web.app/",
   },
   {
     id: "opensched",
@@ -199,7 +225,6 @@ export const projects = [
     tech: ["TypeScript", "Firebase"],
     github: "https://github.com/DaEpickid540/opensched",
     live: "https://opensched-app.web.app/",
-    featured: true,
   },
   {
     id: "forge",
@@ -213,23 +238,26 @@ export const projects = [
     live: "https://forge-hw.web.app/",
   },
   {
-    id: "school-map",
-    title: "School Map",
-    subtitle: "Interactive school mapping system",
-    description: "A mapping system built to help navigate a school campus.",
-    categories: ["basic-js"],
-    tech: ["JavaScript"],
-    github: "https://github.com/DaEpickid540/School-Map",
-    live: "https://daepickid540.github.io/School-Map/",
+    id: "proxvocx",
+    title: "proxvocx",
+    subtitle: "Reach your home PC from any device",
+    description:
+      "Browser mode routes your web traffic through the PC at home, and PC Control mode streams its screen over WebRTC and takes your mouse and keyboard. The Electron app on the PC loads the same page Firebase Hosting serves, so there is one UI to maintain. Pairing goes through Realtime Database with single-use 8-character codes, and several accounts can share one PC.",
+    categories: ["webapps"],
+    tech: ["JavaScript", "Electron", "WebRTC", "Firebase RTDB"],
+    github: "https://github.com/DaEpickid540/proxvocx",
+    live: "https://proxvocx.web.app/",
+    featured: true,
   },
   {
-    id: "masonnavconsole",
-    title: "Mason Nav Console",
-    subtitle: "Navigation console",
-    description: "A JavaScript-based navigation console project.",
+    id: "school-map",
+    title: "School Map",
+    subtitle: "Room finder for a school campus",
+    description:
+      "Pick a building and room across five buildings and three floors, and the floor map shows where it is. Share a route as a short link stored in Firestore, or ask for a room in plain English through an optional Groq-powered AI mode. It still works as a static site with no Firebase config.",
     categories: ["basic-js"],
-    tech: ["JavaScript"],
-    github: "https://github.com/DaEpickid540/MasonNavConsole",
+    tech: ["JavaScript", "Firebase", "Groq API"],
+    github: "https://github.com/DaEpickid540/School-Map",
     live: "https://mason-navigator-app.web.app/",
   },
   {
@@ -244,6 +272,16 @@ export const projects = [
     live: "https://mhsdc.web.app/",
   },
   {
+    id: "hack-club-website",
+    title: "Mason Hack Club Site",
+    subtitle: "Club website",
+    description:
+      "The website for Mason Hack Club, a student-led club that runs workshops and hackathons. Plain HTML and CSS with members, games, and CincyHacks pages.",
+    categories: ["basic-js"],
+    tech: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/DaEpickid540/hack-club-website",
+  },
+  {
     id: "morse",
     title: "Morse 2.0",
     subtitle: "English ⇄ Morse code converter",
@@ -253,7 +291,6 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/DaEpickid540/Morse2.0",
     live: "https://daepickid540.github.io/Morse2.0/",
-    featured: true,
   },
   {
     id: "circle-generator",

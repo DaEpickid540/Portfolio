@@ -78,12 +78,10 @@ a {
   height: 9px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 12px rgba(231, 76, 60, 0.6);
   flex-shrink: 0;
   display: inline-block;
 }
 
-/* ── APP SHELL ──────────────────────────────────────────────── */
 .app-shell {
   display: flex;
   min-height: 100dvh;
@@ -149,22 +147,21 @@ main {
   font-size: clamp(2rem, 5vw, 3rem);
 }
 
-/* ── BUTTONS ────────────────────────────────────────────────── */
 .btn {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   padding: 11px 20px;
-  border-radius: var(--r-full);
-  font-weight: 600;
+  border-radius: var(--r);
+  font-weight: 500;
   border: 1px solid transparent;
   cursor: pointer;
-  transition: all var(--tr);
+  transition: color var(--tr), background var(--tr), border-color var(--tr);
   font-size: 0.85rem;
 }
 
-.btn:hover {
-  transform: translateY(-1px);
+.btn:active {
+  transform: scale(0.98);
 }
 
 .btn-primary {
@@ -245,7 +242,7 @@ main {
     background: var(--bg-inset);
     color: var(--text-2);
     font-size: 1rem;
-    transition: all var(--tr);
+    transition: color var(--tr), border-color var(--tr);
   }
 
   .mobile-menu-btn:hover {

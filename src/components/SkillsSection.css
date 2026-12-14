@@ -25,10 +25,8 @@
 .skill-card h3 {
   margin: 0 0 0.75rem;
   color: var(--accent);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  font-weight: 700;
+  font-size: 0.85rem;
+  font-weight: 500;
 }
 
 .skill-card ul {

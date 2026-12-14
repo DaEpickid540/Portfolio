@@ -2,28 +2,41 @@ import "./SkillsSection.css";
 
 const skillGroups = [
   {
-    label: "Frontend",
-    skills: ["HTML/CSS", "JavaScript", "React", "TypeScript"],
+    label: "Languages",
+    skills: ["JavaScript", "TypeScript", "Python", "C++ (Arduino)", "GDScript", "HTML/CSS"],
   },
   {
-    label: "Backend",
-    skills: ["Node.js / Express", "Firebase / Firestore", "FastAPI", "Flask"],
+    label: "Frontend",
+    skills: ["React", "Vite", "Three.js", "Electron"],
+  },
+  {
+    label: "Backend and cloud",
+    skills: [
+      "Node.js / Express",
+      "Firebase: Auth, Firestore, RTDB, Hosting, security rules",
+      "Cloudflare Workers and KV",
+      "Flask, FastAPI",
+      "WebRTC",
+    ],
   },
   {
     label: "AI / ML",
-    skills: ["Hugging Face", "LoRA fine-tuning", "LLMs", "Ollama"],
+    skills: [
+      "LoRA fine-tuning (PEFT, Unsloth)",
+      "Publishing to Hugging Face",
+      "Ollama and local models",
+      "RAG and embeddings",
+      "MCP servers",
+      "In-browser Whisper and TTS",
+    ],
   },
   {
     label: "Hardware",
-    skills: ["ESP32", "Arduino", "Raspberry Pi"],
+    skills: ["ESP32", "Arduino", "Raspberry Pi", "BLE HID", "Soldering"],
   },
   {
     label: "Tools",
-    skills: ["Git / GitHub", "VS Code", "PC building"],
-  },
-  {
-    label: "Currently Learning",
-    skills: ["Godot 4", "Python"],
+    skills: ["Git / GitHub Actions", "Godot 4", "Playwright", "Firebase emulator tests", "PowerShell", "PC building"],
   },
 ];
 
