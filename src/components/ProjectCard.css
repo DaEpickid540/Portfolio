@@ -8,30 +8,11 @@
   flex-direction: column;
   gap: 0.75rem;
   overflow: hidden;
-  transition: border-color var(--tr), transform var(--tr), box-shadow var(--tr);
-}
-
-.project-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: var(--accent);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform var(--tr);
+  transition: border-color var(--tr);
 }
 
 .project-card:hover {
   border-color: var(--accent-border);
-  transform: translateY(-3px);
-  box-shadow: var(--shadow);
-}
-
-.project-card:hover::before {
-  transform: scaleX(1);
 }
 
 .project-card-head h3 {
@@ -45,10 +26,8 @@
 .project-subtitle {
   margin: 0.2rem 0 0;
   color: var(--accent);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-weight: 600;
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .project-desc {
@@ -68,7 +47,7 @@
 
 .project-subitems a {
   color: var(--accent);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .tech-badges {
@@ -79,8 +58,8 @@
 
 .badge {
   font-size: 0.65rem;
-  padding: 3px 10px;
-  border-radius: var(--r-full);
+  padding: 3px 8px;
+  border-radius: var(--r-sm);
   border: 1px solid var(--border);
   color: var(--text-3);
   background: var(--bg-inset);

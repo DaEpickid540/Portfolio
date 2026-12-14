@@ -20,28 +20,30 @@
 }
 
 .callout-alt::before {
-  background: #607d8b;
+  background: var(--text-3);
 }
 
 .callout-tag {
   display: inline-flex;
   align-items: center;
-  font-size: 0.62rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  font-size: 0.75rem;
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 500;
   border: 1px solid var(--accent-border);
   background: var(--accent-bg);
-  border-radius: var(--r-full);
-  padding: 4px 12px;
+  border-radius: var(--r-sm);
+  padding: 4px 8px;
   margin-bottom: 0.85rem;
 }
 
 .callout-alt .callout-tag {
-  color: #607d8b;
-  border-color: rgba(96, 125, 139, 0.3);
-  background: rgba(96, 125, 139, 0.1);
+  color: var(--text-2);
+  border-color: var(--border);
+  background: var(--bg-inset);
+}
+
+.callout-item + .callout-item {
+  margin-top: 1.5rem;
 }
 
 .callout h2 {

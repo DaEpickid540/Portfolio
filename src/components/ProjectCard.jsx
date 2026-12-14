@@ -17,7 +17,7 @@ export default function ProjectCard({ project }) {
               <a href={item.url} target="_blank" rel="noreferrer">
                 {item.name}
               </a>
-              <span> — {item.note}</span>
+              <span>: {item.note}</span>
             </li>
           ))}
         </ul>
@@ -38,7 +38,7 @@ export default function ProjectCard({ project }) {
           </a>
         )}
         <a href={project.github} target="_blank" rel="noreferrer" className="btn btn-outline">
-          GitHub
+          {project.github.includes("huggingface.co") ? "Hugging Face" : "GitHub"}
         </a>
       </div>
     </article>

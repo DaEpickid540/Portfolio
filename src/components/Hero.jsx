@@ -4,14 +4,13 @@ import "./Hero.css";
 export default function Hero() {
   return (
     <section className="hero">
-      <div className="hero-glow" aria-hidden="true" />
-      <p className="hero-kicker">Student Developer · Age 16</p>
+      <p className="hero-kicker">Student developer</p>
       <h1>
-        I build <span className="accent">real projects</span> at 16.
+        I build and ship <span className="accent">real projects</span>
       </h1>
       <p className="hero-sub">
-        AI agents, ESP32 hardware, Godot games, and Firebase-backed web apps.
-        Shipped, not just planned.
+        AI agents, ESP32 hardware, Godot games, and Firebase web apps. Most of
+        them are live, and the links are below.
       </p>
       <div className="hero-actions">
         <Link to="/projects" className="btn btn-primary">

@@ -14,10 +14,10 @@ Godot games, and Firebase-backed web apps.
 
 ```
 src/
-├── components/   Navbar, Footer, Hero, ProjectCard, SkillsSection, etc.
+├── components/   Sidebar, Contact, Hero, ProjectCard, SkillsSection, etc.
 ├── pages/        Home, Projects, About
-├── data/         projects.js — single source of truth for project cards
-└── context/      ThemeContext — dark/light mode, persisted to localStorage
+├── data/         projects.js, the single source of truth for project cards
+└── context/      ThemeContext: dark/light mode, persisted to localStorage
 ```
 
 ## Develop

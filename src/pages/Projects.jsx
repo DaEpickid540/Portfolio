@@ -10,7 +10,7 @@ export default function Projects() {
           My <span className="accent">Projects</span>
         </h1>
         <p className="hero-sub">
-          Grouped by what they actually are, not just when I built them.
+          Grouped by what they are: AI, hardware, games, web apps, and early JavaScript.
         </p>
       </section>
 
